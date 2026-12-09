@@ -10,6 +10,8 @@
 | Папка | Вариант | Доступные отчёты (`.docx`) | Схемы Logisim (`.circ`) |
 |---|---|---|---|
 | [`variant_06/`](variant_06/) | Вариант 06 | ЛР №1 – ЛР №6 (`Lab1_Var06.docx` .. `Lab6_Var06.docx`) | В отчётах (без отдельных `.circ`) |
+| [`variant_10/`](variant_10/) | Вариант 10 | ЛР №2 (`Lab2_Var10.docx`) | В отчёте (скриншоты и расчёты в тетради) |
 | [`variant_11_alt/`](variant_11_alt/) | Вариант 11 *(альт. версия)* | ЛР №2 – ЛР №5 (`Lab2_Var11_Alt.docx` .. `Lab5_Var11_Alt.docx`) | ЛР №2 (`Lab2_1`, `Lab2_2`), ЛР №3 (`Lab3`), ЛР №4 (`Lab4`) |
-| [`variant_12/`](variant_12/) | Вариант 12 | ЛР №1, №3, №4, №5 (`Lab1_Var12.docx` .. `Lab5_Var12.docx`) | ЛР №3 – ЛР №5 (`Lab3_1..Lab3_3`, `Lab4_1..Lab4_3`, `Lab5_1..Lab5_3`) |
-| [`variant_24/`](variant_24/) | Вариант 24 | ЛР №2, №3, №4, №6 (`Lab2_Var24.docx` .. `Lab6_Var24.docx`) | ЛР №6 (`Lab6_1_RS_Async` .. `Lab6_5_T_FlipFlop`) |
+| [`variant_12/`](variant_12/) | Вариант 12 | ЛР №1, №3–№6 (`Lab1_Var12.docx`, `Lab3_Var12.docx` .. `Lab6_Var12.docx`) | ЛР №3 – ЛР №6 (`Lab3_1..Lab3_3`, `Lab4_1..Lab4_3`, `Lab5_1..Lab5_3`, `Lab6_1_RS_Async..Lab6_5_T_FlipFlop`) |
+| [`variant_15/`](variant_15/) | Вариант 15 | ЛР №1 – ЛР №6 (`Lab1_Var15.docx` .. `Lab6_Var15.docx`) | В отчётах (без отдельных `.circ`) |
+| [`variant_24/`](variant_24/) | Вариант 24 | ЛР №2 – ЛР №4 (`Lab2_Var24.docx` .. `Lab4_Var24.docx`) | В отчётах *(схемы ЛР №6 общие для вариантов, см. `variant_12/`)* |
